@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rscm_\\Downloads\\practicadaw\\WebApplication12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBA7B0A-7802-487F-9843-9421CC05F1E1}|WebApplication12\\WebApplication12.csproj|c:\\users\\rscm_\\downloads\\practicadaw\\webapplication12\\webapplication12\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EFBA7B0A-7802-487F-9843-9421CC05F1E1}|WebApplication12\\WebApplication12.csproj|solutionrelative:webapplication12\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBA7B0A-7802-487F-9843-9421CC05F1E1}|WebApplication12\\WebApplication12.csproj|c:\\users\\rscm_\\downloads\\practicadaw\\webapplication12\\webapplication12\\data\\proyectodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFBA7B0A-7802-487F-9843-9421CC05F1E1}|WebApplication12\\WebApplication12.csproj|solutionrelative:webapplication12\\data\\proyectodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBA7B0A-7802-487F-9843-9421CC05F1E1}|WebApplication12\\WebApplication12.csproj|c:\\users\\rscm_\\downloads\\practicadaw\\webapplication12\\webapplication12\\data\\iproyectodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFBA7B0A-7802-487F-9843-9421CC05F1E1}|WebApplication12\\WebApplication12.csproj|solutionrelative:webapplication12\\data\\iproyectodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBA7B0A-7802-487F-9843-9421CC05F1E1}|WebApplication12\\WebApplication12.csproj|c:\\users\\rscm_\\downloads\\practicadaw\\webapplication12\\webapplication12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFBA7B0A-7802-487F-9843-9421CC05F1E1}|WebApplication12\\WebApplication12.csproj|solutionrelative:webapplication12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBA7B0A-7802-487F-9843-9421CC05F1E1}|WebApplication12\\WebApplication12.csproj|c:\\users\\rscm_\\downloads\\practicadaw\\webapplication12\\webapplication12\\webapplication12.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EFBA7B0A-7802-487F-9843-9421CC05F1E1}|WebApplication12\\WebApplication12.csproj|solutionrelative:webapplication12\\webapplication12.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFBA7B0A-7802-487F-9843-9421CC05F1E1}|WebApplication12\\WebApplication12.csproj|c:\\users\\rscm_\\downloads\\practicadaw\\webapplication12\\webapplication12\\models\\proyecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFBA7B0A-7802-487F-9843-9421CC05F1E1}|WebApplication12\\WebApplication12.csproj|solutionrelative:webapplication12\\models\\proyecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\rscm_\\Downloads\\practicadaw\\WebApplication12\\WebApplication12\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication12\\appsettings.json",
+              "ToolTip": "C:\\Users\\rscm_\\Downloads\\practicadaw\\WebApplication12\\WebApplication12\\appsettings.json",
+              "RelativeToolTip": "WebApplication12\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-21T23:27:35.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rscm_\\Downloads\\practicadaw\\WebApplication12\\WebApplication12\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication12\\Program.cs",
+              "ToolTip": "C:\\Users\\rscm_\\Downloads\\practicadaw\\WebApplication12\\WebApplication12\\Program.cs",
+              "RelativeToolTip": "WebApplication12\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T23:23:58.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProyectoDAO.cs",
+              "DocumentMoniker": "C:\\Users\\rscm_\\Downloads\\practicadaw\\WebApplication12\\WebApplication12\\Data\\ProyectoDAO.cs",
+              "RelativeDocumentMoniker": "WebApplication12\\Data\\ProyectoDAO.cs",
+              "ToolTip": "C:\\Users\\rscm_\\Downloads\\practicadaw\\WebApplication12\\WebApplication12\\Data\\ProyectoDAO.cs",
+              "RelativeToolTip": "WebApplication12\\Data\\ProyectoDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T23:17:26.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IProyectoDAO.cs",
+              "DocumentMoniker": "C:\\Users\\rscm_\\Downloads\\practicadaw\\WebApplication12\\WebApplication12\\Data\\IProyectoDAO.cs",
+              "RelativeDocumentMoniker": "WebApplication12\\Data\\IProyectoDAO.cs",
+              "ToolTip": "C:\\Users\\rscm_\\Downloads\\practicadaw\\WebApplication12\\WebApplication12\\Data\\IProyectoDAO.cs",
+              "RelativeToolTip": "WebApplication12\\Data\\IProyectoDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T23:17:01.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WebApplication12",
+              "DocumentMoniker": "C:\\Users\\rscm_\\Downloads\\practicadaw\\WebApplication12\\WebApplication12\\WebApplication12.csproj",
+              "RelativeDocumentMoniker": "WebApplication12\\WebApplication12.csproj",
+              "ToolTip": "C:\\Users\\rscm_\\Downloads\\practicadaw\\WebApplication12\\WebApplication12\\WebApplication12.csproj",
+              "RelativeToolTip": "WebApplication12\\WebApplication12.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-21T23:16:01.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Proyecto.cs",
+              "DocumentMoniker": "C:\\Users\\rscm_\\Downloads\\practicadaw\\WebApplication12\\WebApplication12\\Models\\Proyecto.cs",
+              "RelativeDocumentMoniker": "WebApplication12\\Models\\Proyecto.cs",
+              "ToolTip": "C:\\Users\\rscm_\\Downloads\\practicadaw\\WebApplication12\\WebApplication12\\Models\\Proyecto.cs",
+              "RelativeToolTip": "WebApplication12\\Models\\Proyecto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T22:56:32.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
